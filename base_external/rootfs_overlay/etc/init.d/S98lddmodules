@@ -9,10 +9,12 @@ case $1 in
         /etc/init.d/module_load hello
         /etc/init.d/scull_load
         /etc/init.d/module_load faulty
+        /etc/init.d/module_load aesdchar
         Ret=0
     ;;
 
     stop)
+        /etc/init.d/module_unload aesdchar
         /etc/init.d/module_unload faulty
         /etc/init.d/scull_unload
         /etc/init.d/module_unload hello
