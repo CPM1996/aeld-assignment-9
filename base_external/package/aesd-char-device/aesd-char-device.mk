@@ -9,16 +9,16 @@
 AESD_CHAR_DEVICE_LICENSE = GPL-2.0
 AESD_CHAR_DEVICE_LICENSE_FILES = COPYING
 
-AESD_CHAR_DEVICE_VERSION = 'e3ba7e47a096728a0289810524095eaf5c1d623a'
+AESD_CHAR_DEVICE_VERSION = '71a807e47be0bc318d5bd92dc329518dbc3ec182'
 # Note: Be sure to reference the *ssh* repository URL here (not https) to work properly
 # with ssh keys and the automated build/test system.
 # Your site should start with git@github.com:
-# AESD_CHAR_DEVICE_SITE = 'git@github.com:CPM1996/aeld-assignment-3-and-later-CPM1996.git'
-# AESD_CHAR_DEVICE_SITE_METHOD = git
-# AESD_CHAR_DEVICE_GIT_SUBMODULES = YES
+AESD_CHAR_DEVICE_SITE = 'git@github.com:CPM1996/aeld-assignment-3-and-later-CPM1996.git'
+AESD_CHAR_DEVICE_SITE_METHOD = git
+AESD_CHAR_DEVICE_GIT_SUBMODULES = YES
 
-AESD_CHAR_DEVICE_SITE = '$(TOPDIR)/../../assignment3'
-AESD_CHAR_DEVICE_SITE_METHOD = local
+# AESD_CHAR_DEVICE_SITE = '$(TOPDIR)/../../assignment3'
+# AESD_CHAR_DEVICE_SITE_METHOD = local
 
 AESD_CHAR_DEVICE_MODULE_SUBDIRS = aesd-char-driver
 
