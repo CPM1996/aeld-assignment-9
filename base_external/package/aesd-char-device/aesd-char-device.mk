@@ -9,7 +9,7 @@
 AESD_CHAR_DEVICE_LICENSE = GPL-2.0
 AESD_CHAR_DEVICE_LICENSE_FILES = COPYING
 
-AESD_CHAR_DEVICE_VERSION = '71a807e47be0bc318d5bd92dc329518dbc3ec182'
+AESD_CHAR_DEVICE_VERSION = '6389db97cc6af9313bc618f56a663927b131e769'
 # Note: Be sure to reference the *ssh* repository URL here (not https) to work properly
 # with ssh keys and the automated build/test system.
 # Your site should start with git@github.com:
